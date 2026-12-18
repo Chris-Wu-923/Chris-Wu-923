@@ -70,6 +70,26 @@ Unparseable values (`not a date`, `abc`) stay in the file and count toward the r
 
 Use `--report json` for a machine-readable summary, or `--report none` to silence it.
 
+## When two headers normalize to the same name
+
+An export can contain both `Amount` and `amount_2`. If another column also normalizes to `amount`, assigning it the next suffix immediately would collide with the existing `amount_2`. The cleaner reserves the original names first.
+
+Run this from `python_csv_cleaner/` using Python 3.
+
+```python
+from csv_cleaner import clean_rows
+
+header = ["Amount", " amount ", "AMOUNT", "amount_2", "Amount"]
+values = ["15", "20", "30", "40", "50"]
+names, rows, _ = clean_rows([header, values])
+
+assert names == ["amount", "amount_3", "amount_4", "amount_2", "amount_5"]
+assert rows == [values]
+assert dict(zip(names, rows[0]))["amount_2"] == "40"
+```
+
+The fourth column keeps its original name and value. This matters when a downstream script selects columns by name.
+
 ## Command-line options
 
 | Option | Description |

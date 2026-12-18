@@ -18,8 +18,14 @@ At 4 dB, theory predicts about 12,501 bit errors per million bits. With seed 42,
 
 [Read the statistical test](https://github.com/Chris-Wu-923/Chris-Wu-923/blob/main/matlab_ber_plotter/tests/test_ber_vs_theory.m) · [Inspect a separate run with seed 1](https://github.com/Chris-Wu-923/Chris-Wu-923/blob/main/matlab_ber_plotter/example_output/ber_bpsk_qpsk_awgn.csv)
 
-## Project inquiries
+## Using these projects
 
-I take on small, clearly scoped projects. A timing diagram, a reference curve or a few anonymized input rows are good starting points.
+The code and tests above are free under the MIT license. For a larger project, I also offer downloadable kits and custom work.
 
-[RTL and testbenches](https://www.fiverr.com/chris_0923dd/write-verilog-systemverilog-rtl-and-a-self-checking-verilator-testbench) · [MATLAB and Python simulations](https://www.fiverr.com/chris_0923dd/simulate-debug-and-plot-ber-fft-and-comms-results-in-matlab-or-python) · [CSV and Excel automation](https://www.fiverr.com/chris_0923dd/clean-csv-or-excel-data-and-automate-invoice-reconciliation-with-python)
+| Project | Paid download on Gumroad | Custom work on Fiverr |
+| :--- | :--- | :--- |
+| Digital design | [Verilog Testbench Kit · $19](https://9156094125948.gumroad.com/l/kawjpe) adds AXI4-Lite, a reusable testbench template and a CI workflow. | [RTL and testbenches](https://www.fiverr.com/chris_0923dd/write-verilog-systemverilog-rtl-and-a-self-checking-verilator-testbench) |
+| Communications | [BER/FER Plot Kit · $29](https://9156094125948.gumroad.com/l/crfpaq) covers Rayleigh fading, multipath OFDM and LDPC. | [MATLAB and Python simulations](https://www.fiverr.com/chris_0923dd/simulate-debug-and-plot-ber-fft-and-comms-results-in-matlab-or-python) |
+| Data cleanup | [Python Data Cleaner Pro · $15](https://9156094125948.gumroad.com/l/nzliwy) compares Excel or CSV lists by key or by amount and date. | [CSV and Excel automation](https://www.fiverr.com/chris_0923dd/clean-csv-or-excel-data-and-automate-invoice-reconciliation-with-python) |
+
+For custom work, send a timing diagram, a reference curve or a few anonymized rows through the relevant Fiverr listing.
