@@ -1,0 +1,9 @@
+ Order ID ,Customer  Name,Order Date, Amount (USD) ,Status,Notes
+1001,  Alice   Chen ,2024-03-05,"$1,250.00",shipped,
+1002,Bob Martin,03/07/2024,(45.50),REFUND,  customer   called
+1003,Carla Diaz,"Mar 9, 2024",980,shipped,N/A
+,,,,,
+1004,Dan Wu,2024/03/10,12.5%,pending,null
+1001,Alice Chen,2024-03-05,1250,shipped,
+1005,  ,2024-03-11,300,pending,-
+1006,Eve Park,not a date,abc,shipped,check amount
